@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+{% if data %}
+
+<h2>Certificate Verified ✅</h2>
+
+<p>Certificate ID : {{ data[0] }}</p>
+<p>Name : {{ data[1] }}</p>
+<p>Course : {{ data[2] }}</p>
+<p>College : {{ data[3] }}</p>
+
+{% else %}
+
+<h2>Certificate Not Found ❌</h2>
+
+{% endif %}
+
+</body>
+</html>
